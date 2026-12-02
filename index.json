@@ -1,0 +1,61 @@
+{
+  "format": 1,
+  "modules": [
+    {
+      "id": "huanggua-fixed",
+      "name": "黄瓜短剧",
+      "version": "1.4.9",
+      "description": "黄瓜短剧修复版 · 修复播放鉴权与封面",
+      "api": 1,
+      "adult": false,
+      "repo": "mronewhite1024/huanggua-fixed",
+      "tag": "v1.4.9",
+      "sha256": {
+        "manifest.json": "502d6b5815fef492bd7d9ce633c04de28c162f3cb02818ce3553b5d2b95d17ea",
+        "main.js": "00454a9c6efe39f8b5651d578247f418f1a056fc29a396b6e4a16b8df91ae655"
+      }
+    },
+    {
+      "id": "huangdou-yibai",
+      "name": "黄豆短剧",
+      "version": "1.0.1",
+      "description": "黄豆短剧 · 2026-12 可用线路修复版",
+      "api": 1,
+      "adult": true,
+      "repo": "mronewhite1024/huangdou-yibai",
+      "tag": "v1.0.1",
+      "sha256": {
+        "manifest.json": "be4c78b271731fdf1d49eeda0977ddc704bd5e4b505f68328e344f05c9532f93",
+        "main.js": "34498f01f023bb0d2605301c051c42c407e4174e60f677ea2abbb35da93afe6c"
+      }
+    },
+    {
+      "id": "yeguo-theater",
+      "name": "野果剧场",
+      "version": "1.0.1",
+      "description": "野果剧场 · 多线路短剧",
+      "api": 1,
+      "adult": false,
+      "repo": "mronewhite1024/yeguo-theater",
+      "tag": "v1.0.1",
+      "sha256": {
+        "manifest.json": "6da5e7c162cd5e20ea46da7822886e965631f95a64f1ee5ffa71af49d9bc226b",
+        "main.js": "853a3193641bb75789d595b6d8ce54226d22b95176feae1a2a214b121c153458"
+      }
+    },
+    {
+      "id": "huangguoai",
+      "name": "黄果剧场",
+      "version": "1.0.1",
+      "description": "黄果剧场 · AI 短剧",
+      "api": 1,
+      "adult": false,
+      "repo": "mronewhite1024/huangguoai",
+      "tag": "v1.0.1",
+      "sha256": {
+        "manifest.json": "c798531cc44165664281fa4e021c3994b9bd5a61dba1a0d11677daa3f70e296d",
+        "main.js": "da5c9fbd2f4b18775782f59d8a30d5d5f9893506bb61b45f2ee70746cb8c7fe6"
+      }
+    }
+  ]
+}
