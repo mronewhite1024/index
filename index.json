@@ -198,6 +198,48 @@
       }
     },
     {
+      "id": "madou",
+      "name": "麻豆视频",
+      "version": "1.0.0",
+      "description": "麻豆视频站源 · 分类 · 搜索 · 多线路 M3U8 播放",
+      "api": 1,
+      "adult": true,
+      "repo": "mronewhite1024/madou-yibai",
+      "tag": "v1.0.0",
+      "sha256": {
+        "manifest.json": "7d9549fea61cb7d5fbf816b79f03faba46afcfb7c09686bc1c41979085a5002c",
+        "main.js": "77cba635168d96dbb916ed5b0a63b523c2dd0b99414ec216e336b33cfdbcde1c"
+      }
+    },
+    {
+      "id": "ppnix",
+      "name": "PPnix",
+      "version": "1.0.0",
+      "description": "PPnix 影视站源，支持分类、搜索、详情与 HLS 播放。",
+      "api": 1,
+      "adult": false,
+      "repo": "mronewhite1024/ppnix-yibai",
+      "tag": "v1.0.0",
+      "sha256": {
+        "manifest.json": "98b64798a15fd1a70bab5466b627d179326cdfc5bf58594cede44f1c0b8d58a0",
+        "main.js": "5e45e8f7967eece9ee15626673b4353da7de0123165de539329f686cba49705e"
+      }
+    },
+    {
+      "id": "sejuchang",
+      "name": "色剧场",
+      "version": "1.0.2",
+      "description": "色剧场站源 · 分类 · 搜索 · 多线路播放 · 去广告 · 全部分页",
+      "api": 1,
+      "adult": true,
+      "repo": "mronewhite1024/sejuchang-yibai",
+      "tag": "v1.0.2",
+      "sha256": {
+        "manifest.json": "576bc41a330f9aeb4a2d8a20d42fc83aab2141c737a34950841883f797a05446",
+        "main.js": "ee51510a069c4105cb2450899875184a0d936ccd18724e6ffdf4907388f8c0ae"
+      }
+    },
+    {
       "id": "sorani",
       "name": "青空",
       "version": "1.0.2",
@@ -209,6 +251,20 @@
       "sha256": {
         "manifest.json": "819479010feb90051c5b1904113c1eb538c242653e0ad2d9e12f975d48f7cdce",
         "main.js": "bf3ec8646db2b1d8c3bc9cc1ac774dc530018401a6d60b979b6c92219c79cb50"
+      }
+    },
+    {
+      "id": "xhzone",
+      "name": "XHZone",
+      "version": "1.0.1",
+      "description": "XHZone 影视站源，保留全部分类，支持全部分页、搜索、详情与 HLS 播放。",
+      "api": 1,
+      "adult": true,
+      "repo": "mronewhite1024/xhzone-yibai",
+      "tag": "v1.0.1",
+      "sha256": {
+        "manifest.json": "12c44194234edae886ea54e38c1e7dececb0d3d637541380e164d1d365866712",
+        "main.js": "b690b8c3a7e7f5e5362c9244b456dd817b5536f7fa9020ba9ba1c172c27251ee"
       }
     },
     {
