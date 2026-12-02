@@ -2,10 +2,108 @@
   "format": 1,
   "modules": [
     {
+      "id": "beabox",
+      "name": "笔盒",
+      "version": "1.0.1",
+      "description": "分类视频 · 在线搜索",
+      "api": 1,
+      "adult": true,
+      "repo": "mronewhite1024/beabox",
+      "tag": "v1.0.1",
+      "sha256": {
+        "manifest.json": "a9bad28677eefb7b454647c031694f2fb3d279dbde24a423d081349578d4928a",
+        "main.js": "0daff652429bdc456f7cd873f6fbe4bdf81a33ef634618239313430f1de4ab57"
+      }
+    },
+    {
+      "id": "dsd-custom",
+      "name": "帝果",
+      "version": "1.0.5",
+      "description": "帝果短剧站源，支持主备域名自动切换、分类、搜索、详情与播放解析。",
+      "api": 1,
+      "adult": true,
+      "repo": "mronewhite1024/dsd-custom",
+      "tag": "v1.0.5",
+      "sha256": {
+        "manifest.json": "5f04e9f3b761051d90433cb59aad50454e355fcc48a97e9c79b0d289c58da4c6",
+        "main.js": "3e3e9c9fcec8715daf3edd24b0d4ed044ab1bd63f806513282790026d2df356d"
+      }
+    },
+    {
+      "id": "ffzy",
+      "name": "非凡影视",
+      "version": "1.0.0",
+      "description": "非凡影视采集站源，支持分类、搜索、详情与播放。",
+      "api": 1,
+      "adult": false,
+      "repo": "mronewhite1024/ffzy",
+      "tag": "v1.0.0",
+      "sha256": {
+        "manifest.json": "b73a88dc465157c51b04ddc01b785b96726893714260dbb1b089549fa89174d2",
+        "main.js": "95aa20bf930d73060681aecd429e97b39f19fe1a6a046c516ce7b8f9d4c17d1c"
+      }
+    },
+    {
+      "id": "hanxiaoquan",
+      "name": "韩小圈",
+      "version": "1.0.1",
+      "description": "韩剧 · 韩国电影 · 综艺动漫",
+      "api": 1,
+      "adult": false,
+      "repo": "mronewhite1024/hanxiaoquan",
+      "tag": "v1.0.1",
+      "sha256": {
+        "manifest.json": "0e4df821ae106434135d9697fe6f6bf26e4cc4b0f8f51811250f2ef850bf5d62",
+        "main.js": "fb5237db127315994456dac11bd392867cf3d24beab2cfc17f1d0b6cc2be6f05"
+      }
+    },
+    {
+      "id": "heitao",
+      "name": "黑桃",
+      "version": "1.0.2",
+      "description": "分类短剧 · 在线搜索",
+      "api": 1,
+      "adult": true,
+      "repo": "mronewhite1024/heitao",
+      "tag": "v1.0.2",
+      "sha256": {
+        "manifest.json": "2fb279603dbeef9873141ac6fccb9625da9f5198d165ed9b957b427586a0d3bd",
+        "main.js": "982fc646ae5e4bd0287a1b62f63d9db73396d0e88a9583df0d6c47494bfc9773"
+      }
+    },
+    {
+      "id": "hongguo-self",
+      "name": "红果",
+      "version": "1.0.15",
+      "description": "短剧 · 漫剧 · AI 剧 · 听书 · 多维筛选 · 原生榜单",
+      "api": 1,
+      "adult": false,
+      "repo": "mronewhite1024/hongguo-self",
+      "tag": "v1.0.15",
+      "sha256": {
+        "manifest.json": "5daabb7b7b3072b221a32b9b54fc0f8af142e288107d1f8342a3313cd681bb2b",
+        "main.js": "ce2c10c82d2d51f07a1d2b17de87fc71b08935921320db28fb39e93e9363e489"
+      }
+    },
+    {
+      "id": "huangdou",
+      "name": "黄豆",
+      "version": "1.0.1",
+      "description": "精选短剧 · 2026-12 线路修复版（仅保留可用官方域名）",
+      "api": 1,
+      "adult": true,
+      "repo": "mronewhite1024/huangdou",
+      "tag": "v1.0.1",
+      "sha256": {
+        "manifest.json": "30cd347308e95465be6f1d4dfeacebc934a771d93355eaa0c23137c0a6eba65e",
+        "main.js": "34498f01f023bb0d2605301c051c42c407e4174e60f677ea2abbb35da93afe6c"
+      }
+    },
+    {
       "id": "huanggua-fixed",
       "name": "黄瓜短剧",
       "version": "1.4.9",
-      "description": "黄瓜短剧修复版 · 修复播放鉴权与封面",
+      "description": "黄瓜短剧修复版 · 修复播放鉴权与封面（保留线上版本）",
       "api": 1,
       "adult": false,
       "repo": "mronewhite1024/huanggua-fixed",
@@ -16,45 +114,101 @@
       }
     },
     {
-      "id": "huangdou-yibai",
-      "name": "黄豆短剧",
+      "id": "huangguo-old",
+      "name": "黄果旧版",
+      "version": "1.0.0",
+      "description": "旧 API 剧库",
+      "api": 1,
+      "adult": true,
+      "repo": "mronewhite1024/huangguo-old",
+      "tag": "v1.0.0",
+      "sha256": {
+        "manifest.json": "4453792710e2a8d661de20cd6cf869ed31daba993b594e7e66784bc95b6c75ca",
+        "main.js": "7cb1e3431c6dcb2371627b761ae1de4da87478f2d6cc0cf86098c77d4a1d94f0"
+      }
+    },
+    {
+      "id": "huangguoai",
+      "name": "黄果 AI",
       "version": "1.0.1",
-      "description": "黄豆短剧 · 2026-12 可用线路修复版",
+      "description": "AI 短剧",
+      "api": 1,
+      "adult": true,
+      "repo": "mronewhite1024/huangguoai",
+      "tag": "v1.0.1",
+      "sha256": {
+        "manifest.json": "5c1510cc70e90bcd2aef18e2cd53d3ca73178e8dcd4a2412a3ffe8d9d5d8fb43",
+        "main.js": "dca5c368deedba817a66926dca863a295cb5b3fb6b6c23d79f1df050f905e8ab"
+      }
+    },
+    {
+      "id": "huangju",
+      "name": "剧果",
+      "version": "1.0.1",
+      "description": "热门 · 最新 · 分类短剧",
       "api": 1,
       "adult": true,
       "repo": "mronewhite1024/huangdou-yibai",
       "tag": "v1.0.1",
       "sha256": {
-        "manifest.json": "be4c78b271731fdf1d49eeda0977ddc704bd5e4b505f68328e344f05c9532f93",
-        "main.js": "34498f01f023bb0d2605301c051c42c407e4174e60f677ea2abbb35da93afe6c"
+        "manifest.json": "6a0b6e6a0876be2585a3f165d16b38209794029fa799482e283d7650117c36bf",
+        "main.js": "33dd8316c42f3e0fb34b189c50a6414e983a4b7b4cbe05bbbc8f24d20d6bff5b"
       }
     },
     {
-      "id": "yeguo-theater",
-      "name": "野果剧场",
-      "version": "1.0.1",
-      "description": "野果剧场 · 多线路短剧",
+      "id": "ikanbot",
+      "name": "爱看机器人",
+      "version": "1.0.5",
+      "description": "爱看机器人（ikanbot）——全网聚合搜索式影视源，多线路可切换",
       "api": 1,
       "adult": false,
+      "repo": "mronewhite1024/ffzy",
+      "tag": "v1.0.5",
+      "sha256": {
+        "manifest.json": "ee4cc7ed52548bbfebaf8bb85871776ce665a645c7dedef1d0c93af01667bdaa",
+        "main.js": "9d886e67b1e36ed0911b9b701292fe578d6de505fe2f0e4ac8bd6d5abc950767"
+      }
+    },
+    {
+      "id": "jinguoduanju",
+      "name": "禁果短剧",
+      "version": "1.0.3",
+      "description": "推荐 · 分类短剧 · 在线搜索",
+      "api": 1,
+      "adult": true,
+      "repo": "mronewhite1024/hongguo-self",
+      "tag": "v1.0.3",
+      "sha256": {
+        "manifest.json": "9ef62f9bd63e74cd51103471e596811865458bf706b36c2307886c23cb0dd419",
+        "main.js": "0355f47e650e977fe778316d441b49ffe28d7eda7be5161a6e6a3ef412f34454"
+      }
+    },
+    {
+      "id": "sorani",
+      "name": "青空",
+      "version": "1.0.2",
+      "description": "番剧 · 剧场动画 · 特摄",
+      "api": 1,
+      "adult": false,
+      "repo": "mronewhite1024/huanggua-fixed",
+      "tag": "v1.0.2",
+      "sha256": {
+        "manifest.json": "819479010feb90051c5b1904113c1eb538c242653e0ad2d9e12f975d48f7cdce",
+        "main.js": "bf3ec8646db2b1d8c3bc9cc1ac774dc530018401a6d60b979b6c92219c79cb50"
+      }
+    },
+    {
+      "id": "yeguo",
+      "name": "野果",
+      "version": "1.0.1",
+      "description": "分类短剧 · 在线搜索",
+      "api": 1,
+      "adult": true,
       "repo": "mronewhite1024/yeguo-theater",
       "tag": "v1.0.1",
       "sha256": {
-        "manifest.json": "6da5e7c162cd5e20ea46da7822886e965631f95a64f1ee5ffa71af49d9bc226b",
-        "main.js": "853a3193641bb75789d595b6d8ce54226d22b95176feae1a2a214b121c153458"
-      }
-    },
-    {
-      "id": "huangguoai",
-      "name": "黄果剧场",
-      "version": "1.0.1",
-      "description": "黄果剧场 · AI 短剧",
-      "api": 1,
-      "adult": false,
-      "repo": "mronewhite1024/huangguoai",
-      "tag": "v1.0.1",
-      "sha256": {
-        "manifest.json": "c798531cc44165664281fa4e021c3994b9bd5a61dba1a0d11677daa3f70e296d",
-        "main.js": "da5c9fbd2f4b18775782f59d8a30d5d5f9893506bb61b45f2ee70746cb8c7fe6"
+        "manifest.json": "9b824f83d77dced6582ff00ef2ec9267c486dd64a9958940786310b0d64440df",
+        "main.js": "2d20af726c9b867a7ad9ef73bf9f269f49a301dfa0358e2ba1138a926033fe36"
       }
     }
   ]
