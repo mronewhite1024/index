@@ -170,6 +170,20 @@
       }
     },
     {
+      "id": "hudie",
+      "name": "蝴蝶影视",
+      "version": "1.0.0",
+      "description": "蝴蝶影视站源 · 电影/电视剧/综艺/动漫/短剧 · 分类、搜索、详情与直连 HLS 播放",
+      "api": 1,
+      "adult": true,
+      "repo": "mronewhite1024/hudie",
+      "tag": "v1.0.0",
+      "sha256": {
+        "manifest.json": "20ee953dceb779a1cae240677aea989488da6cee9b305f48c8ef01befb256f92",
+        "main.js": "4fd6c1c13d6fb0f68390f84ad1557c6d1c3a3f0d88e09139b6aad2a79b3419db"
+      }
+    },
+    {
       "id": "ikanbot",
       "name": "爱看机器人",
       "version": "1.0.5",
@@ -251,6 +265,20 @@
       "sha256": {
         "manifest.json": "819479010feb90051c5b1904113c1eb538c242653e0ad2d9e12f975d48f7cdce",
         "main.js": "bf3ec8646db2b1d8c3bc9cc1ac774dc530018401a6d60b979b6c92219c79cb50"
+      }
+    },
+    {
+      "id": "wujinzy",
+      "name": "无尽资源",
+      "version": "1.0.0",
+      "description": "无尽资源（wujinzy.com / .net / .co / .cc 同一站）· MacCMS 采集接口 · 分类、搜索、详情与直连 HLS 播放 · 四域名与双接口主备",
+      "api": 1,
+      "adult": true,
+      "repo": "mronewhite1024/wujinzy",
+      "tag": "v1.0.0",
+      "sha256": {
+        "manifest.json": "e30ae4eb3dafbc173919a9545d51b19ca3d148f3f0cf5e5106a4bbaa06cbdbf4",
+        "main.js": "93267055bcd2b0ae1e64331b3e2e79cb49e79d988aea62fc983230eefcd7eba0"
       }
     },
     {
