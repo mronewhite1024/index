@@ -298,15 +298,15 @@
     {
       "id": "yeguo",
       "name": "野果",
-      "version": "1.0.1",
-      "description": "分类短剧 · 在线搜索",
+      "version": "1.0.2",
+      "description": "分类短剧 · 在线搜索 · 新线路自动发现",
       "api": 1,
       "adult": true,
       "repo": "mronewhite1024/yeguo-theater",
-      "tag": "v1.0.1",
+      "tag": "v1.0.2",
       "sha256": {
-        "manifest.json": "9b824f83d77dced6582ff00ef2ec9267c486dd64a9958940786310b0d64440df",
-        "main.js": "2d20af726c9b867a7ad9ef73bf9f269f49a301dfa0358e2ba1138a926033fe36"
+        "manifest.json": "c096560451bf224aa4c496979bcc48b5ef1bc7906b60437e3a8df4625fdebe55",
+        "main.js": "342fe24e36194381a150d11a73d325f6e7944c29fef70e5edd979474848f9ca2"
       }
     }
   ]
