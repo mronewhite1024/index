@@ -308,6 +308,34 @@
         "manifest.json": "c096560451bf224aa4c496979bcc48b5ef1bc7906b60437e3a8df4625fdebe55",
         "main.js": "342fe24e36194381a150d11a73d325f6e7944c29fef70e5edd979474848f9ca2"
       }
+    },
+    {
+      "id": "juliang",
+      "name": "巨量影视",
+      "version": "1.0.0",
+      "description": "巨量影视站源模块，支持分类、目录、搜索、详情与播放解析。",
+      "api": 1,
+      "adult": true,
+      "repo": "mronewhite1024/juliang",
+      "tag": "v1.0.0",
+      "sha256": {
+        "manifest.json": "06fba7a32c9b15083bcc370e9e145a7f05593c3d57dd59bedde4142abca2be3c",
+        "main.js": "0663b8985a5c34f17f1fcba76f9a11dc77044ae75e8a3aa285589bcf9c4a0a16"
+      }
+    },
+    {
+      "id": "jp98",
+      "name": "精品98",
+      "version": "1.0.0",
+      "description": "精品98 成人视频站源 · 国产自拍/主播/欧美/日本无码/AI短剧 · 分类、搜索、详情与 AES-128 HLS 播放",
+      "api": 1,
+      "adult": true,
+      "repo": "mronewhite1024/jp98",
+      "tag": "v1.0.0",
+      "sha256": {
+        "manifest.json": "02a31afb0df45eafaa08541604d2d348e505413a3ceac6928ca71b24edb7bd72",
+        "main.js": "f2c70e397130c61426d06ac235ba9a5f3d0d58592237b1974b8dc54caeeb9cfd"
+      }
     }
   ]
 }
