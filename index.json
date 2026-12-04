@@ -116,15 +116,15 @@
     {
       "id": "huanggua-fixed",
       "name": "黄瓜短剧",
-      "version": "1.4.9",
-      "description": "黄瓜短剧修复版 · 修复播放鉴权与封面（保留线上版本）",
+      "version": "1.4.10",
+      "description": "黄瓜短剧 · 新增极速 CloudFront 线路 · 主备线路自动切换 · 修复播放404与封面串图",
       "api": 1,
       "adult": false,
       "repo": "mronewhite1024/huanggua-fixed",
-      "tag": "v1.4.9",
+      "tag": "v1.4.10",
       "sha256": {
-        "manifest.json": "502d6b5815fef492bd7d9ce633c04de28c162f3cb02818ce3553b5d2b95d17ea",
-        "main.js": "00454a9c6efe39f8b5651d578247f418f1a056fc29a396b6e4a16b8df91ae655"
+        "manifest.json": "6d80385336be85297bd50a7bc9759981077c131227f0727478e17bb24c47f901",
+        "main.js": "26d255f1e32bd51d494d75fec8c5602ea42f6c2a07d300983aadafaca88caa3f"
       }
     },
     {
