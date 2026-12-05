@@ -86,20 +86,6 @@
       }
     },
     {
-      "id": "hongguo-self",
-      "name": "红果",
-      "version": "1.0.15",
-      "description": "短剧 · 漫剧 · AI 剧 · 听书 · 多维筛选 · 原生榜单",
-      "api": 1,
-      "adult": false,
-      "repo": "mronewhite1024/hongguo-self",
-      "tag": "v1.0.15",
-      "sha256": {
-        "manifest.json": "5daabb7b7b3072b221a32b9b54fc0f8af142e288107d1f8342a3313cd681bb2b",
-        "main.js": "ce2c10c82d2d51f07a1d2b17de87fc71b08935921320db28fb39e93e9363e489"
-      }
-    },
-    {
       "id": "huangdou",
       "name": "黄豆",
       "version": "1.0.1",
