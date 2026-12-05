@@ -378,6 +378,20 @@
         "manifest.json": "d32d506defd4edec9168704e9b0db1e499586d1a4b09b81e603ad077835a811a",
         "main.js": "bc86ba6aa94cf7ef1734f4c9605714f9744047147ac420b42c68323eb463999c"
       }
+    },
+    {
+      "id": "naixxzy",
+      "name": "奶香香影视",
+      "version": "1.0.1",
+      "description": "奶香香影视（原奶香香资源）· MacCMS 采集接口 · 分类、搜索、详情与直连 HLS 播放 · 主备域名自动切换 · 片头去广告",
+      "api": 1,
+      "adult": true,
+      "repo": "mronewhite1024/naixxzy",
+      "tag": "v1.0.1",
+      "sha256": {
+        "manifest.json": "b2cea2c1920334b2611bc1e74605f1e8f89bfdf76df5427c01820465c62ae562",
+        "main.js": "96d652c7b4c8a99cda37d8ed5ea9f2ac4f125a7591328e600becbe66142f7e70"
+      }
     }
   ]
 }
