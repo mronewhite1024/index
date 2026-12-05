@@ -336,6 +336,48 @@
         "manifest.json": "02a31afb0df45eafaa08541604d2d348e505413a3ceac6928ca71b24edb7bd72",
         "main.js": "f2c70e397130c61426d06ac235ba9a5f3d0d58592237b1974b8dc54caeeb9cfd"
       }
+    },
+    {
+      "id": "aosikazy1",
+      "name": "奥斯卡影视",
+      "version": "1.0.1",
+      "description": "奥斯卡影视（原奥斯卡资源网）· MacCMS 采集接口 · 分类、搜索、详情与直连 HLS 播放 · 主备域名自动切换 · 片头去广告",
+      "api": 1,
+      "adult": true,
+      "repo": "mronewhite1024/aosikazy1",
+      "tag": "v1.0.1",
+      "sha256": {
+        "manifest.json": "60fbba0db9f466cb72ecc23ed2f8a14c0350fe429d55aa86aabb544497cb4095",
+        "main.js": "00aa48d9fb4dc72de3da6355269ef08a77b87e69de46283919d631ce29575a77"
+      }
+    },
+    {
+      "id": "jkunzy",
+      "name": "jkun影视",
+      "version": "1.0.1",
+      "description": "jkun影视（原jkun资源站）· MacCMS 采集接口 · 分类、搜索、详情与直连 HLS 播放 · 主备域名自动切换 · 片头去广告",
+      "api": 1,
+      "adult": true,
+      "repo": "mronewhite1024/jkunzy",
+      "tag": "v1.0.1",
+      "sha256": {
+        "manifest.json": "b9646782931059a2db6b586e729f2f32c63656e9bcbe1531cbc17294aba85585",
+        "main.js": "f6223ec7197c7eacad22067f6fafc69facc43466dc29c322ab592868e2b8f2b7"
+      }
+    },
+    {
+      "id": "thzy1",
+      "name": "桃花影视",
+      "version": "1.0.1",
+      "description": "桃花影视（原桃花资源采集）· MacCMS 采集接口 · 分类、搜索、详情与直连 HLS 播放 · 主备域名自动切换 · 片头去广告",
+      "api": 1,
+      "adult": true,
+      "repo": "mronewhite1024/thzy1",
+      "tag": "v1.0.1",
+      "sha256": {
+        "manifest.json": "d32d506defd4edec9168704e9b0db1e499586d1a4b09b81e603ad077835a811a",
+        "main.js": "bc86ba6aa94cf7ef1734f4c9605714f9744047147ac420b42c68323eb463999c"
+      }
     }
   ]
 }
